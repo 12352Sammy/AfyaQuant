@@ -100,7 +100,7 @@ For optimal results, we choose k ≈ (π/4)√N.
 ### Step 1: Install Dependencies
 
 ```bash
-cd grover_health_search
+cd AfyaQuant
 pip install -r requirements.txt
 ```
 
@@ -170,7 +170,7 @@ Classically, you must check each entry. Quantum mechanically, we manipulate all 
 ## 🔍 Code Structure
 
 ```
-grover_health_search/
+AfyaQuant/
 ├── main.py              # Core Grover's algorithm implementation
 ├── requirements.txt     # Python dependencies
 └── README.md           # This file
